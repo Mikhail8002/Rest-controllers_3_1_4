@@ -1,4 +1,4 @@
-package ru.kata.spring.boot_security.demo.entity;
+package ru.kata.spring.boot_security.demo.DTO;
 
 import javax.validation.constraints.*;
 import java.util.Set;
